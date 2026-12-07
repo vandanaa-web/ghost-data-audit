@@ -1,4 +1,4 @@
-# Evaluation report (synthetic benchmark, 60 cases, 8 scenario types)
+ # Evaluation report (synthetic benchmark, 60 cases, 8 scenario types)
 | Metric | Result |
 |---|---|
 | Case-level status accuracy | 100% (60/60) |
