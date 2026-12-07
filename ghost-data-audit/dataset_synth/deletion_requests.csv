@@ -3,7 +3,7 @@ case_000,person0@mail.example,2026-09-01T00:00:00,PARTIALLY_COMPLETE,2026-09-05T
 case_001,person1@mail.example,2026-09-01T00:00:00,COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
 case_002,person2@mail.example,2026-09-01T00:00:00,PARTIALLY_COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
 case_003,person3@mail.example,2026-09-01T00:00:00,NOT_STARTED,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
-case_004,person4@mail.example,2026-09-01T00:00:00,COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
+case_004,person4@mail.example,2026-09-01T00:00:00,COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR. 
 case_005,person5@mail.example,2026-09-01T00:00:00,COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
 case_006,person6@mail.example,2026-09-01T00:00:00,NOT_STARTED,2026-09-05T00:00:00,2026-10-01T00:00:00,"I want to keep my account, please update my shipping address."
 case_007,person7@mail.example,2026-09-01T00:00:00,COMPLETE,2026-09-05T00:00:00,2026-10-01T00:00:00,Please delete all my data under GDPR.
